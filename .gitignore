@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+backend/human_firewall.db
+frontend/node_modules/
+frontend/dist/
